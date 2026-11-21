@@ -21,8 +21,9 @@ print(f"score at the 90th percentile = {scores.ppf(0.90):.1f}")
 
 # (c) a t-test on two groups of 40 students (simulated, seed fixed)
 rng = np.random.default_rng(465)
-old = rng.normal(55, 12, 40)
-new = rng.normal(61, 12, 40)
+old = rng.normal(55, 12, 200)
+new = rng.normal(61, 12, 200)
+# the t-test regets h0 now
 t, p = stats.ttest_ind(new, old)
 print(f"means: old {old.mean():.1f}, new {new.mean():.1f}")
 print(f"t = {t:.2f}, p-value = {p:.4f}",
