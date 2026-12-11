@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from sklearn.impute import SimpleImputer
 
-DATA = Path(__file__).resolve().parents[1] / "data"
+DATA = Path.cwd().parent / "data"
 peng = pd.read_csv(DATA / "penguins.csv")
 
 print("sex values:", peng["sex"].value_counts(dropna=False).to_dict())

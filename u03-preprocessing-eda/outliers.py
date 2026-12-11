@@ -2,7 +2,7 @@
 from pathlib import Path
 import pandas as pd
 
-DATA = Path(__file__).resolve().parents[1] / "data"
+DATA = Path.cwd().parent / "data"
 house = pd.read_csv(DATA / "housing.csv")
 rooms = house["total_rooms"] / house["households"]   # rooms per household
 
